@@ -1,0 +1,20 @@
+instrument: AAPL
+start_date: "2015-01-01"
+end_date: "2025-01-01"
+interval: 1d
+feature_windows:
+  - 5
+  - 10
+  - 20
+horizon: 1
+model:
+  type: xgboost
+  params:
+    n_estimators: 200
+    max_depth: 5
+    learning_rate: 0.05
+    subsample: 0.8
+    colsample_bytree: 0.8
+    random_state: 42
+threshold: 0.55
+transaction_cost: 0.0005
